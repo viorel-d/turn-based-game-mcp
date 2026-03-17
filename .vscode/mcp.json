@@ -1,15 +1,13 @@
 {
   "servers": {
-    "turn-based-games": {
-      "command": "node",
-      "args": ["dist/server.js"],
-      "cwd": "./mcp-server"
-    },
+    // "turn-based-games": {
+    //   "command": "node",
+    //   "args": ["dist/server.js"],
+    //   "cwd": "./mcp-server"
+    // },
     "playwright": {
-      "command": "npx",
-      "args": [
-        "@playwright/mcp@latest"
-      ]
+      "type": "stdio",
+      "command": "mcp-server-playwright"
     }
   }
 }
